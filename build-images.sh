@@ -18,7 +18,7 @@ reponame="linkwarden"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=ghcr.io/linkwarden/linkwarden
-LINKWARDEN_VERSION=v2.16.3
+LINKWARDEN_VERSION=v2.17.0
 # Create a new empty container image
 container=$(buildah from scratch)
 
